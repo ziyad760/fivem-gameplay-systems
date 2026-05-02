@@ -22,4 +22,5 @@ Gameplay system tuning
 
 Note:
 This represents practical experience working on live server environments, focusing on improving and maintaining gameplay systems.
-<img width="650" height="1083" alt="image" src="https://github.com/user-attachments/assets/2c716464-cb89-4bf4-864b-fd12c74008f8" />
+<img width="1016" height="1062" alt="image" src="https://github.com/user-attachments/assets/2d2b444c-c438-4d85-a5e6-424678e1314b" />
+
